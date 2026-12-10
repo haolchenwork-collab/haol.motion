@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  // 404 頁可能出現在任何路徑底下，所以用 <base> 把連結都指回網站根目錄（GitHub Pages 在 /haol.motion/ 底下）
+  document.write('<base href="' + (/github\.io$/.test(location.hostname) ? '/haol.motion/' : '/') + '">');
+</script>
+<title>找不到這一頁 | 浩辰 HaoChen</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css?v=170">
+<style>
+  .nf { padding-block: clamp(56px, 10vw, 120px) 72px; }
+  .nf-code { margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(96px, 22vw, 280px); line-height: .85; letter-spacing: -.04em; }
+  .nf-code span { color: var(--accent); }
+  .nf h1 { margin: 28px 0 8px; font-size: clamp(22px, 3vw, 32px); font-weight: 700; }
+  .nf p { margin: 0; color: var(--muted); }
+  .nf .nf-code { color: var(--fg); }
+  .nf-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+  .nf-actions a { font-family: var(--mono); font-size: 13px; letter-spacing: .08em; padding: 14px 22px; border: 1px solid var(--line); border-radius: 999px; }
+  .nf-actions a:first-child { background: var(--accent); color: #000; border-color: var(--accent); }
+  .nf-actions a:hover { border-color: var(--accent); }
+  .nf-actions a:first-child:hover { color: #000; opacity: .85; }
+  .nf-works { padding-bottom: 96px; }
+  .nf-works .bar { padding-block: 24px 20px; }
+  .nf-works .bar h2 { margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(24px, 3vw, 36px); }
+  .nf-works .card-cap { padding-top: 4px; }
+  .nf-works .media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+</style>
+<script data-goatcounter="https://haolmotion.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body class="nf-page">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">HAOCHEN<span class="dot">.</span><span class="zh">浩辰</span></a>
+    <nav class="nav" aria-label="主選單">
+      <a href="work/index.html">WORK</a>
+      <a href="lab/index.html">CREATIVE</a>
+      <a href="about/index.html">ABOUT</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap nf">
+    <p class="nf-code" aria-hidden="true">404<span>.</span></p>
+    <h1>這一頁不見了</h1>
+    <p>網址可能打錯了，或作品已經搬家。This page doesn't exist (anymore).</p>
+    <div class="nf-actions">
+      <a href="index.html">回首頁 →</a>
+      <a href="work/index.html">看全部作品</a>
+    </div>
+  </section>
+
+  <section class="wrap nf-works" aria-label="精選作品">
+    <div class="bar"><h2>Selected Work</h2></div>
+    <div class="grid-3">
+      <a class="card" href="work/golden-horse-62.html">
+        <div class="media ratio-16x9"><img src="images/golden-horse-62-cover-960.jpg" alt="Golden Horse 62nd 畫面" loading="lazy"></div>
+        <div class="card-cap"><div class="card-title"><div><h3>Golden Horse 62nd</h3><span class="zh">第 62 屆 金馬獎典禮動態設計</span></div><span class="mono muted">2025</span></div></div>
+      </a>
+      <a class="card" href="work/new-taipei-dome.html">
+        <div class="media ratio-16x9"><img src="images/new-taipei-dome-cover-960.jpg" alt="New Taipei Dome 畫面" loading="lazy"></div>
+        <div class="card-cap"><div class="card-title"><div><h3>New Taipei Dome</h3><span class="zh">新北市大巨蛋 宣傳影片</span></div><span class="mono muted">2025</span></div></div>
+      </a>
+      <a class="card" href="work/food-taipei-2026.html">
+        <div class="media ratio-16x9"><img src="images/food-taipei-cover-960.jpg" alt="FOOD TAIPEI EXPO 畫面" loading="lazy"></div>
+        <div class="card-cap"><div class="card-title"><div><h3>FOOD TAIPEI EXPO</h3><span class="zh">台北國際食品展 宣傳</span></div><span class="mono muted">2026</span></div></div>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <p class="mono muted kicker">LET'S MAKE THINGS MOVE · 合作洽詢</p>
+    <a class="big-mail" href="mailto:haolchen.work@gmail.com">haolchen.work<span class="at">@</span><wbr>gmail.com</a>
+    <div class="footer-row">
+      <div class="links">
+        <a href="https://www.instagram.com/haol2.5d/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.behance.net/1044b10990be" target="_blank" rel="noopener">Behance ↗</a>
+        <a href="https://www.linkedin.com/in/haochen-liao-a58705299" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+      <span class="muted">© 2026 HaoChen Liao</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

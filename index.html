@@ -5,10 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>浩辰 HaoChen | Motion Designer</title>
 <meta name="description" content="浩辰 HaoChen，台灣動態設計師。擅長 2D 動態設計與角色動畫，融合 2D、3D 與實拍，做品牌宣傳、廣告與片頭。">
-<meta property="og:title" content="浩辰 HaoChen | Motion Designer">
-<meta property="og:description" content="2D Motion Designer / 3D Artist，台灣。">
-<meta property="og:image" content="images/og-image.jpg">
 <link rel="icon" href="images/favicon.png">
+<link rel="canonical" href="https://haol-motion.pages.dev/">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="浩辰 HaoChen | Motion Designer">
+<meta property="og:title" content="浩辰 HaoChen | Motion Designer">
+<meta property="og:description" content="浩辰 HaoChen，台灣動態設計師。擅長 2D 動態設計與角色動畫，融合 2D、3D 與實拍，做品牌宣傳、廣告與片頭。">
+<meta property="og:url" content="https://haol-motion.pages.dev/">
+<meta property="og:image" content="https://haol-motion.pages.dev/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -64,10 +73,10 @@
       <div class="tile t-reel" id="reel">
         <div class="media reel-media" data-reel>
           <img src="images/reel-cover.jpg" alt="Reel 2024 封面畫面">
-          <!-- Reel 影片：透過 jsDelivr（比 GitHub Pages 快很多）讀 repository 裡的 videos/reel.mp4，網址裡那串是 commit 編號。
-               換影片：替換 videos/reel.mp4（20 MB 以內）並推上去，再把網址裡的 commit 編號換成新的。讀不到時依序改用本站檔案、Vimeo -->
-          <video class="reel-bg" data-reel-bg data-vimeo-fallback="1057715669" src="https://cdn.jsdelivr.net/gh/haolchenwork-collab/haol.motion@819c51241b86c79a0ca4b1824e60fb2e7a85625a/videos/reel.mp4" data-local-src="videos/reel.mp4" poster="images/reel-cover.jpg" muted autoplay loop playsinline preload="auto" aria-hidden="true"></video>
-          <!-- 手機（760px 以下）改讀壓縮版 videos/reel-mobile.mp4（960×540，約 4 MB，原檔 15 MB）；讀不到時一樣退回原檔、再退回 Vimeo。
+          <!-- Reel 影片：直接讀本站的 videos/reel.mp4（1080p、約 9 MB，2-pass 1200k 壓過）。讀不到時改用 Vimeo。
+               換影片：ffmpeg -i 原檔.mp4 -an -c:v libx264 -preset slow -b:v 1200k -pass 1 -f null /dev/null，再用 -pass 2 -maxrate 2400k -bufsize 4800k -movflags +faststart 輸出成 reel.mp4 -->
+          <video class="reel-bg" data-reel-bg data-vimeo-fallback="1057715669" src="videos/reel.mp4" poster="images/reel-cover.jpg" muted autoplay loop playsinline preload="auto" aria-hidden="true"></video>
+          <!-- 手機（760px 以下）改讀壓縮版 videos/reel-mobile.mp4（960×540，約 4 MB）；讀不到時一樣退回原檔、再退回 Vimeo。
                換 Reel 時記得也重壓這支：ffmpeg -i reel.mp4 -an -vf scale=960:-2 -c:v libx264 -preset slow -crf 27 -maxrate 550k -bufsize 1100k -movflags +faststart reel-mobile.mp4 -->
           <script>(function(){var v=document.currentScript.previousElementSibling;if(v&&v.tagName==='VIDEO'&&matchMedia('(max-width: 760px)').matches){v.src='videos/reel-mobile.mp4';}})();</script>
           <button class="player reel-sound" type="button" data-vimeo="1057715669" aria-label="開聲音完整觀看 Reel 2024">
@@ -96,27 +105,27 @@
       <a class="more" href="work/index.html">全部作品 →</a>
     </div>
     <div class="bento works">
-      <a class="w w-xl" href="work/tiaf-2023.html" data-loop="https://video.wixstatic.com/video/f77ff6_44d2cbd12e064f059b0bd9a6b92530d2/720p/mp4/file.mp4">
+      <a class="w w-xl" href="work/tiaf-2023.html" data-loop="videos/wix/v_44d2cbd12e064f059b0bd9a6b92530d2.mp4">
         <div class="media"><img src="https://i.vimeocdn.com/video/1707358898-6cf7469ad96512fa2e7b1263941865910c4da98f896ddbfa3b40169299178a05-d_960" alt="TIAF 2023 畫面"></div>
         <span class="no">01</span>
         <div class="cap"><h3>TIAF 2023</h3><span>台中國際動畫影展 · Mixcode · 2023</span></div>
       </a>
-      <a class="w" href="work/gma33-best-mv.html" data-loop="https://video.wixstatic.com/video/f77ff6_f83020e20cfd41d6a6223190d2f51a57/720p/mp4/file.mp4">
+      <a class="w" href="work/gma33-best-mv.html" data-loop="videos/wix/v_f83020e20cfd41d6a6223190d2f51a57.mp4">
         <div class="media"><img src="https://i.vimeocdn.com/video/1463521733-8dfbd9f5793710e302b53d33e5f2ccc88f342b96d79074cbb57e0e76fda21e27-d_960" alt="GMA 33rd Best MV 畫面"></div>
         <span class="no">02</span>
         <div class="cap"><h3>GMA 33rd Best MV</h3><span>金曲獎 最佳MV獎 · Mixcode · 2022</span></div>
       </a>
-      <a class="w" href="work/disney-channel-ident.html" data-loop="https://video.wixstatic.com/video/f77ff6_0792560e12c6493597c62dec11dfd483/720p/mp4/file.mp4">
+      <a class="w" href="work/disney-channel-ident.html" data-loop="videos/wix/v_0792560e12c6493597c62dec11dfd483.mp4">
         <div class="media"><img src="https://i.vimeocdn.com/video/883895719-76ed44dfb6d6820244ab88bd862053456ae959bafb5f0530ce23c5590e9e94ec-d_960" alt="Disney Channel Ident 畫面"></div>
         <span class="no">03</span>
         <div class="cap"><h3>Disney Channel Ident</h3><span>頻道識別 · 27 Design · 2020</span></div>
       </a>
-      <a class="w" href="work/thrifty-family.html" data-loop="https://video.wixstatic.com/video/f77ff6_7af5d7559ced4fc5999f21051f23aea0/720p/mp4/file.mp4">
+      <a class="w" href="work/thrifty-family.html" data-loop="videos/wix/v_7af5d7559ced4fc5999f21051f23aea0.mp4">
         <div class="media"><img src="https://i.vimeocdn.com/video/1935424180-2307a5abde63c9d593bbc540b5cd8b5206a120f3aa556042882dc35f4d9c231b-d_960" alt="The Thrifty Family 畫面"></div>
         <span class="no">04</span>
         <div class="cap"><h3>The Thrifty Family</h3><span>影集片頭 · Mixcode · 2024</span></div>
       </a>
-      <a class="w" href="work/national-day-2019.html" data-loop="https://video.wixstatic.com/video/f77ff6_364b991575bc47a7be513058d8fd5dce/720p/mp4/file.mp4">
+      <a class="w" href="work/national-day-2019.html" data-loop="videos/wix/v_364b991575bc47a7be513058d8fd5dce.mp4">
         <div class="media"><img src="https://i.vimeocdn.com/video/820053853-285f77f78dbf045ed3afd7480a94d53795b7a6c8758641067e5c0ce520e63c6c-d_960" alt="Taiwan National Day 畫面"></div>
         <span class="no">05</span>
         <div class="cap"><h3>Taiwan National Day</h3><span>國慶 · 27 Design · 2019</span></div>
@@ -154,7 +163,7 @@
           <div><b data-count="16">16</b><span>商業專案</span></div>
         </div>
         <div class="who">
-          <div class="media"><img src="https://static.wixstatic.com/media/f77ff6_eb79823f402641d3b574b8847a627529~mv2.png/v1/fill/w_800,h_1000,al_c,q_90,enc_auto/portrait.png" alt="廖浩辰個人照" loading="lazy"></div>
+          <div class="media"><img src="images/wix/i_eb79823f402641d3b574b8847a627529_w_800.jpg" alt="廖浩辰個人照" loading="lazy"></div>
           <p>廖浩辰 HaoChen Liao<br><a class="more" href="about/index.html">更多關於我 →</a></p>
         </div>
       </div>
@@ -278,6 +287,6 @@
 </div>
 
 <script src="js/intro.js?v=98"></script>
-<script src="js/main.js?v=185"></script>
+<script src="js/main.js?v=186"></script>
 </body>
 </html>
