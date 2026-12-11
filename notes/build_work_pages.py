@@ -184,7 +184,7 @@ ZH = {'process': '製作過程', 'element': '元素', 'styleframe': '風格畫�
       'making of': '幕後', 'title': '片名', 'original': '原始畫面', 'animation': '動畫', 'compositing': '合成',
       'stage': '舞台', 'exhibit': '展示', 'logo animation': 'LOGO 動態', 'previz': '前期預覽', 'banner': '橫幅', 'elements': '元素',
       'nominee frame': '入圍開框', 'nominees': '入圍', 'in memoriam': '逝世影人', 'package': '節目包裝', 'background': '背景', 'on air': '直播現場', 'on site': '活動現場',
-      'key visual': '主視覺', 'award title': '獎項片頭', 'opening': '典禮開場', 'trailer': '預告'}
+      'key visual': '主視覺', 'poster': '海報', 'award title': '獎項片頭', 'opening': '典禮開場', 'trailer': '預告'}
 
 
 # 作品中文名以浩辰提供的為準（覆蓋 Wix 頁上的寫法）
