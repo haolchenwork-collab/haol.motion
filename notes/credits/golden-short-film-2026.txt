@@ -1,4 +1,4 @@
 # 2026 台北國際金片子大賽 Credits（浩辰提供，2026-12-11）
 客戶 Client：台北市電影委員會 Taipei Film Commission
-美術設計：周昀叡
-動態設計：廖浩辰
+Designer：周昀叡 Zhou, Yun-Ruei
+Director：廖浩辰 Hao Chen Liao
