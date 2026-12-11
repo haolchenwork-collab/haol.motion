@@ -22,7 +22,6 @@
 | 2019 國慶 Taiwan Forward | work/nationday2019 | 364585226（27Design, 2019） | 364b991575bc47a7be513058d8fd5dce |
 | Ballbreaker | work/breakball | 843768853（MixCode, 2023） | 84dab39932eb416da05acca2c43a2fd6 |
 | 金融知識+ EP7 | work/goodfinancialseriesep7 | 776099322（JL DESIGN, 2022） | — |
-| Gogoro Share | work/gogoropromotevideo | 沒有 Vimeo，影片在 Wix：02d5bf36da1e45f29247b9c5d0b88035（只有 720p） | 同左 |
 | 新竹市消防博物館 | work/hsinchufiremuseum | 659557254：已失效，Vimeo 回傳 404 | — |
 | 台灣燈會 2025 | work/tlf2025 | 1067632531（廖浩辰, 2025） | ee03b8c40fd0490e907eb4d1c1db2bb1 |
 | 空集端午 | work/dragonboatfestival | 884537476（廖浩辰, 2021.06） | 55cfbad986c4406bbfe81bdc16c54fb2 |
