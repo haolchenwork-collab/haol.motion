@@ -1,0 +1,350 @@
+{
+ "W": 980,
+ "H": 2900,
+ "source": "Google Drive folder 2604_金片子 (hoal, 2026-12-11)",
+ "items": [
+  {
+   "t": "t",
+   "r": [
+    204,
+    100,
+    520,
+    30
+   ],
+   "l": [
+    {
+     "x": "Golden Short Film Awards 2026",
+     "s": "255,255,255|23.9|400|display-extrabold|l"
+    }
+   ]
+  },
+  {
+   "t": "t",
+   "r": [
+    204,
+    130,
+    520,
+    30
+   ],
+   "l": [
+    {
+     "x": "2026 台北國際金片子大賽 主視覺與典禮動態設計",
+     "s": "255,255,255|13|400|display-extrabold|l"
+    }
+   ]
+  },
+  {
+   "t": "t",
+   "r": [
+    204,
+    167,
+    419,
+    51
+   ],
+   "l": [
+    {
+     "x": "Award / 2026 / Freelance / Role Motion：Key Visual、Trailer、Package",
+     "s": "255,255,255|18|400|display|l"
+    }
+   ]
+  },
+  {
+   "t": "t",
+   "r": [
+    204,
+    230,
+    520,
+    150
+   ],
+   "l": [
+    {
+     "x": "第 16 屆台北國際金片子大賽的動態主視覺與頒獎典禮包裝。\n從徵件期的動態海報、入圍影展預告，到典禮開場、獎項片頭與得獎字卡，用一道道藍色光柱和膠卷線條串起整個賽事。",
+     "s": "255,255,255|18|400|display|l"
+    }
+   ]
+  },
+  {
+   "t": "t",
+   "r": [
+    204,
+    400,
+    520,
+    150
+   ],
+   "l": [
+    {
+     "x": "Motion key visual and ceremony package for the 16th Taipei International Golden Short Film Awards.\nFrom the animated call-for-entries poster and the finalist showcase trailer to the ceremony opening, award titles and winner lower thirds, columns of blue light and film strips tie the whole festival together.",
+     "s": "255,255,255|18|400|display|l"
+    }
+   ]
+  },
+  {
+   "t": "t",
+   "r": [
+    204,
+    520,
+    300,
+    32
+   ],
+   "l": [
+    {
+     "x": "Opening",
+     "s": "255,255,255|25.1|400|display-bold|l"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    204,
+    560,
+    572,
+    322
+   ]
+  },
+  {
+   "t": "t",
+   "r": [
+    204,
+    900,
+    300,
+    32
+   ],
+   "l": [
+    {
+     "x": "Trailer",
+     "s": "255,255,255|25.1|400|display-bold|l"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    204,
+    940,
+    572,
+    322
+   ]
+  },
+  {
+   "t": "t",
+   "r": [
+    204,
+    1300,
+    300,
+    32
+   ],
+   "l": [
+    {
+     "x": "Key Visual",
+     "s": "255,255,255|25.1|400|display-bold|l"
+    }
+   ]
+  },
+  {
+   "t": "v",
+   "r": [
+    204,
+    1350,
+    170,
+    240
+   ],
+   "src": "../videos/golden-short-film-2026/kv-poster.mp4",
+   "poster": "../images/golden-short-film-2026/kv-poster.jpg",
+   "o": [
+    720,
+    1016
+   ],
+   "wide": true
+  },
+  {
+   "t": "v",
+   "r": [
+    380,
+    1350,
+    396,
+    223
+   ],
+   "src": "../videos/golden-short-film-2026/kv-wide.mp4",
+   "poster": "../images/golden-short-film-2026/kv-wide.jpg",
+   "o": [
+    1280,
+    720
+   ],
+   "wide": true
+  },
+  {
+   "t": "t",
+   "r": [
+    204,
+    1600,
+    300,
+    32
+   ],
+   "l": [
+    {
+     "x": "Award Title",
+     "s": "255,255,255|25.1|400|display-bold|l"
+    }
+   ]
+  },
+  {
+   "t": "v",
+   "r": [
+    204,
+    1650,
+    280,
+    158
+   ],
+   "src": "../videos/golden-short-film-2026/title-general.mp4",
+   "poster": "../images/golden-short-film-2026/title-general.jpg",
+   "o": [
+    1280,
+    720
+   ],
+   "wide": true
+  },
+  {
+   "t": "v",
+   "r": [
+    490,
+    1650,
+    280,
+    158
+   ],
+   "src": "../videos/golden-short-film-2026/title-personal.mp4",
+   "poster": "../images/golden-short-film-2026/title-personal.jpg",
+   "o": [
+    1280,
+    720
+   ],
+   "wide": true
+  },
+  {
+   "t": "v",
+   "r": [
+    204,
+    1850,
+    280,
+    158
+   ],
+   "src": "../videos/golden-short-film-2026/title-special.mp4",
+   "poster": "../images/golden-short-film-2026/title-special.jpg",
+   "o": [
+    1280,
+    720
+   ],
+   "wide": true
+  },
+  {
+   "t": "v",
+   "r": [
+    490,
+    1850,
+    280,
+    158
+   ],
+   "src": "../videos/golden-short-film-2026/title-jury.mp4",
+   "poster": "../images/golden-short-film-2026/title-jury.jpg",
+   "o": [
+    1280,
+    720
+   ],
+   "wide": true
+  },
+  {
+   "t": "t",
+   "r": [
+    204,
+    2100,
+    300,
+    32
+   ],
+   "l": [
+    {
+     "x": "Lower third",
+     "s": "255,255,255|25.1|400|display-bold|l"
+    }
+   ]
+  },
+  {
+   "t": "v",
+   "r": [
+    204,
+    2150,
+    185,
+    104
+   ],
+   "src": "../videos/golden-short-film-2026/l3-general.mp4",
+   "poster": "../images/golden-short-film-2026/l3-general.jpg",
+   "o": [
+    1280,
+    720
+   ],
+   "wide": true
+  },
+  {
+   "t": "v",
+   "r": [
+    395,
+    2150,
+    185,
+    104
+   ],
+   "src": "../videos/golden-short-film-2026/l3-personal.mp4",
+   "poster": "../images/golden-short-film-2026/l3-personal.jpg",
+   "o": [
+    1280,
+    720
+   ],
+   "wide": true
+  },
+  {
+   "t": "v",
+   "r": [
+    586,
+    2150,
+    185,
+    104
+   ],
+   "src": "../videos/golden-short-film-2026/l3-special.mp4",
+   "poster": "../images/golden-short-film-2026/l3-special.jpg",
+   "o": [
+    1280,
+    720
+   ],
+   "wide": true
+  },
+  {
+   "t": "t",
+   "r": [
+    204,
+    2400,
+    300,
+    32
+   ],
+   "l": [
+    {
+     "x": "Background",
+     "s": "255,255,255|25.1|400|display-bold|l"
+    }
+   ]
+  },
+  {
+   "t": "v",
+   "r": [
+    204,
+    2450,
+    572,
+    322
+   ],
+   "src": "../videos/golden-short-film-2026/bg-loop.mp4",
+   "poster": "../images/golden-short-film-2026/bg-loop.jpg",
+   "o": [
+    1280,
+    720
+   ],
+   "wide": true
+  }
+ ]
+}
