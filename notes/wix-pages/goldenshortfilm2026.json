@@ -43,7 +43,7 @@
    ],
    "l": [
     {
-     "x": "Award / 2026 / Freelance / Role Motion：Key Visual、Trailer、Package",
+     "x": "Award / 2026 / Freelance / Role Motion：Key Visual、Opening、Package",
      "s": "255,255,255|18|400|display|l"
     }
    ]
@@ -58,7 +58,7 @@
    ],
    "l": [
     {
-     "x": "第 16 屆台北國際金片子大賽的動態主視覺與頒獎典禮包裝。\n從徵件期的動態海報、入圍影展預告，到典禮開場、獎項片頭與得獎字卡，用一道道藍色光柱和膠卷線條串起整個賽事。",
+     "x": "第 16 屆台北國際金片子大賽的動態主視覺與頒獎典禮包裝。\n從徵件期的動態海報到典禮開場、獎項片頭與得獎字卡，用一道道藍色光柱和膠卷線條串起整個賽事。",
      "s": "255,255,255|18|400|display|l"
     }
    ]
@@ -73,7 +73,7 @@
    ],
    "l": [
     {
-     "x": "Motion key visual and ceremony package for the 16th Taipei International Golden Short Film Awards.\nFrom the animated call-for-entries poster and the finalist showcase trailer to the ceremony opening, award titles and winner lower thirds, columns of blue light and film strips tie the whole festival together.",
+     "x": "Motion key visual and ceremony package for the 16th Taipei International Golden Short Film Awards.\nFrom the animated call-for-entries poster to the ceremony opening, award titles and winner lower thirds, columns of blue light and film strips tie the whole festival together.",
      "s": "255,255,255|18|400|display|l"
     }
    ]
@@ -98,30 +98,6 @@
    "r": [
     204,
     560,
-    572,
-    322
-   ]
-  },
-  {
-   "t": "t",
-   "r": [
-    204,
-    900,
-    300,
-    32
-   ],
-   "l": [
-    {
-     "x": "Trailer",
-     "s": "255,255,255|25.1|400|display-bold|l"
-    }
-   ]
-  },
-  {
-   "t": "p",
-   "r": [
-    204,
-    940,
     572,
     322
    ]
@@ -193,8 +169,8 @@
    "r": [
     204,
     1650,
-    280,
-    158
+    185,
+    104
    ],
    "src": "../videos/golden-short-film-2026/title-general.mp4",
    "poster": "../images/golden-short-film-2026/title-general.jpg",
@@ -207,10 +183,10 @@
   {
    "t": "v",
    "r": [
-    490,
+    395,
     1650,
-    280,
-    158
+    185,
+    104
    ],
    "src": "../videos/golden-short-film-2026/title-personal.mp4",
    "poster": "../images/golden-short-film-2026/title-personal.jpg",
@@ -223,29 +199,13 @@
   {
    "t": "v",
    "r": [
-    204,
-    1850,
-    280,
-    158
+    586,
+    1650,
+    185,
+    104
    ],
    "src": "../videos/golden-short-film-2026/title-special.mp4",
    "poster": "../images/golden-short-film-2026/title-special.jpg",
-   "o": [
-    1280,
-    720
-   ],
-   "wide": true
-  },
-  {
-   "t": "v",
-   "r": [
-    490,
-    1850,
-    280,
-    158
-   ],
-   "src": "../videos/golden-short-film-2026/title-jury.mp4",
-   "poster": "../images/golden-short-film-2026/title-jury.jpg",
    "o": [
     1280,
     720
