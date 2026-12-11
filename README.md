@@ -31,8 +31,14 @@ files/                放履歷 PDF
 
 ## 影片從哪裡來
 
-作品的完整影片都用 Vimeo 播放，滑過卡片時播的短片段則直接讀 Wix 上的檔案。完整對照表在 `notes/video-map.md`。
-等 Wix 網站要關掉時，要先把那些片段下載下來放進 `videos/`，再把卡片上 `data-loop` 的網址換成本站的檔案。
+作品的完整影片都用 Vimeo 播放。原本從 Wix 讀的短循環、GIF 和圖片，已經全部下載進本站：影片在 `videos/wix/`（GIF 已轉成無聲循環 mp4，檔名開頭 `g_`），圖片在 `images/wix/`。現在網站不再依賴 Wix。
+
+## 分享預覽與搜尋
+
+- 主要網址是 https://haol-motion.pages.dev/ ，每頁的 canonical、分享預覽（og:image）都指向這裡；GitHub Pages 的網址還能用，但 Google 會把它當成副本。
+- 首頁、About、Work、Creative 用 `images/og-image.jpg`；每個作品頁用 `images/og/<檔名>.jpg`（1200×630）。新增作品時記得也做一張。
+- `sitemap.xml` 列出所有頁面，新增作品時加一行；`robots.txt` 擋掉 /admin/。
+- `404.html` 是找不到頁面時顯示的頁面。
 
 ## 新增一個作品
 

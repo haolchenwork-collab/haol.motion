@@ -1139,7 +1139,8 @@ if (box) {
       el.title = entry.querySelector('h3').textContent;
     } else {
       el = document.createElement('video');
-      el.setAttribute('data-src', film);
+      // 格子裡用 data-grid 的小檔（較小、無聲），點開的燈箱才用 data-film 的原檔
+      el.setAttribute('data-src', entry.getAttribute('data-grid') || film);
       el.muted = true; el.loop = true; el.autoplay = true; el.playsInline = true;
       el.setAttribute('muted', ''); el.setAttribute('playsinline', '');
       el.addEventListener('error', function () { el.remove(); });
