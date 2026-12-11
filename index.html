@@ -56,7 +56,7 @@
     <div class="bento hero-grid">
       <div class="hero-left">
         <div class="tile line t-title" data-layer="1">
-          <span class="tile-label"><span>Portfolio 2019 — 2026</span><span>廖浩辰</span></span>
+          <span class="tile-label"><span>Portfolio 2019 — 2026</span></span>
           <h1>2D Motion<br>Designer<span class="slash">/</span><br>3D Artist</h1>
         </div>
         <div class="tile t-intro" data-layer="2">
@@ -73,11 +73,11 @@
       <div class="tile t-reel" id="reel">
         <div class="media reel-media" data-reel>
           <img src="images/reel-cover.jpg" alt="Reel 2024 封面畫面">
-          <!-- Reel 影片：直接讀本站的 videos/reel.mp4（1080p、約 9 MB，2-pass 1200k 壓過）。讀不到時改用 Vimeo。
-               換影片：ffmpeg -i 原檔.mp4 -an -c:v libx264 -preset slow -b:v 1200k -pass 1 -f null /dev/null，再用 -pass 2 -maxrate 2400k -bufsize 4800k -movflags +faststart 輸出成 reel.mp4 -->
+          <!-- Reel 影片：直接讀本站的 videos/reel.mp4（1080p、約 22 MB，從原檔 24_reel.mp4 用 2-pass 3000k 壓；1200k 太糊）。讀不到時改用 Vimeo。
+               換影片：ffmpeg -i 原檔.mp4 -an -c:v libx264 -preset slower -b:v 3000k -pass 1 -f null /dev/null，再用 -pass 2 -maxrate 6000k -bufsize 12000k -movflags +faststart 輸出成 reel.mp4 -->
           <video class="reel-bg" data-reel-bg data-vimeo-fallback="1057715669" src="videos/reel.mp4" poster="images/reel-cover.jpg" muted autoplay loop playsinline preload="auto" aria-hidden="true"></video>
-          <!-- 手機（760px 以下）改讀壓縮版 videos/reel-mobile.mp4（960×540，約 4 MB）；讀不到時一樣退回原檔、再退回 Vimeo。
-               換 Reel 時記得也重壓這支：ffmpeg -i reel.mp4 -an -vf scale=960:-2 -c:v libx264 -preset slow -crf 27 -maxrate 550k -bufsize 1100k -movflags +faststart reel-mobile.mp4 -->
+          <!-- 手機（760px 以下）改讀壓縮版 videos/reel-mobile.mp4（960×540，約 7 MB；換 Reel 時從原檔重壓，不要從 reel.mp4 再壓一次）；讀不到時一樣退回原檔、再退回 Vimeo。
+               換 Reel 時記得也重壓這支：ffmpeg -i 原檔.mp4 -an -vf scale=960:-2:flags=lanczos -c:v libx264 -preset slower -b:v 1000k（2-pass）-maxrate 2000k -bufsize 4000k -movflags +faststart reel-mobile.mp4 -->
           <script>(function(){var v=document.currentScript.previousElementSibling;if(v&&v.tagName==='VIDEO'&&matchMedia('(max-width: 760px)').matches){v.src='videos/reel-mobile.mp4';}})();</script>
           <button class="player reel-sound" type="button" data-vimeo="1057715669" aria-label="開聲音完整觀看 Reel 2024">
             <span class="play">
