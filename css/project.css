@@ -193,3 +193,9 @@
 .pj-split .pj-film, .pj-split .pj-film .media.pj-tall { width: 100%; margin: 0; }
 .pj-split .pj-brief { display: flex; flex-direction: column; gap: 24px; padding: 0; margin: 0; border: 0; }
 @media (max-width: 800px) { .pj-split { grid-template-columns: 1fr; gap: 32px; } .pj-split .pj-film .media.pj-tall { width: min(100%, 420px); margin-inline: auto; } }
+
+/* 左大右二小的排法（json "mosaic": true），例如金片子的獎項片頭 */
+.pj-mosaic { display: grid; grid-template-columns: 2fr 1fr; gap: 8px; margin: 0 auto 8px; }
+.pj-sec .pj-mosaic { width: min(100%, 960px); margin-inline: auto; }
+.pj-mosaic > .pj-cell { min-width: 0; aspect-ratio: var(--ar); }
+.pj-mosaic > .pj-cell:first-child { grid-row: span 2; aspect-ratio: auto; }

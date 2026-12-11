@@ -266,6 +266,9 @@ def rows_html(media, row_h=260):
         mw = ' style="max-width:{:.0f}px"'.format(cap)
         if any(m.get('wide') for m in row):        # json 標 "wide": true 的素材，整列撐滿內容寬度（重要的主素材）
             mw = ''
+        if len(row) == 3 and any(m.get('mosaic') for m in row):   # json 標 "mosaic": true：左邊一張大的，右邊兩張小的上下疊
+            out.append('<div class="pj-mosaic">{}</div>'.format(''.join(cells)))
+            continue
         out.append('<div class="pj-row n{}"{}>{}</div>'.format(min(len(row), 4), mw, ''.join(cells)))
     return '\n'.join(out)
 
