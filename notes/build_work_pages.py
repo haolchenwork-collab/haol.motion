@@ -34,7 +34,6 @@ PAGES = [
     ('gma33-best-mv', 'gma33bestmv', 'GMA 33rd · Best MV', '第 33 屆金曲獎 最佳MV獎', '2022', ['726967776']),
     ('gma33-best-hakka', 'gma33besthakka', 'GMA 33rd · Best Hakka Singer', '第 33 屆金曲獎 最佳客語歌手', '2022', ['727259221']),
     ('good-financial-ep7', 'goodfinancialseriesep7', 'Good Financial EP7', '金融知識+ 第七集', '2022', ['776099322']),
-    ('gogoro-share', 'gogoropromotevideo', 'Gogoro Share', '品牌宣傳', '', ['wix:02d5bf36da1e45f29247b9c5d0b88035']),
     ('gma31-best-taiwanese-male', 'gma31besttaiwanesemale', 'GMA 31st · Best Taiwanese Male', '第 31 屆金曲獎 最佳台語男歌手', '2020', ['464960271']),
     ('disney-channel-ident', 'disneychannel', 'Disney Channel Ident', '迪士尼頻道 識別動畫', '2020', ['411747351']),
     ('national-day-2019', 'nationday2019', 'Taiwan National Day', '2019 國慶 Taiwan Forward', '2019', ['364585226']),
