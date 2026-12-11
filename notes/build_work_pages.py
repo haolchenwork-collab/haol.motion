@@ -18,7 +18,7 @@ VTHUMB = 'https://i.vimeocdn.com/video/{}-d_1280'
 
 # 檔名, Wix json, 標題, 中文, 年份, Vimeo 編號（依頁面上播放器的順序）, Vimeo 縮圖, 沒有 Vimeo 時用的 Wix 影片
 PAGES = [
-    ('golden-short-film-2026', 'goldenshortfilm2026', 'Golden Short Film Awards 2026', '2026 金片子大賽 主視覺與典禮動態設計', '2026', ['localw:../videos/golden-short-film-2026/opening.mp4:../images/golden-short-film-2026/opening.jpg']),
+    ('golden-short-film-2026', 'goldenshortfilm2026', 'Golden Short Film Awards 2026', '2026 金片子大賽 典禮動態設計', '2026', ['localw:../videos/golden-short-film-2026/opening.mp4:../images/golden-short-film-2026/opening.jpg']),
     ('taitung-expo-2026', 'taitungexpo2026', 'Taitung Expo 2026', '2026台東教育展 角色宣傳動態設計', '2026', ['local:../videos/taitung-expo-2026/promo.mp4:../images/taitung-expo-2026-poster.jpg']),
     ('food-taipei-2026', 'foodtaipei2026', 'FOOD TAIPEI EXPO 2026', '台北國際食品展 宣傳', '2026', ['1204108119:e924efaed1']),
     ('spark-101', 'spark101', 'SPARK 101', '台北 101 雙跨年 主視覺', '2025', ['1167946988']),
@@ -188,7 +188,7 @@ ZH = {'process': '製作過程', 'element': '元素', 'styleframe': '風格畫�
 
 
 # 作品中文名以浩辰提供的為準（覆蓋 Wix 頁上的寫法）
-SUB_FIX = {'golden-short-film-2026': '2026 台北國際金片子大賽 主視覺與典禮動態設計', 'food-taipei-2026': '台北國際食品展 宣傳', 'taitung-expo-2026': '2026台東教育展 角色宣傳動態設計', 'golden-horse-61': '第 61 屆 金馬獎典禮動態設計', 'golden-horse-62': '第 62 屆 金馬獎典禮動態設計'}
+SUB_FIX = {'golden-short-film-2026': '2026 台北國際金片子大賽 典禮動態設計', 'food-taipei-2026': '台北國際食品展 宣傳', 'taitung-expo-2026': '2026台東教育展 角色宣傳動態設計', 'golden-horse-61': '第 61 屆 金馬獎典禮動態設計', 'golden-horse-62': '第 62 屆 金馬獎典禮動態設計'}
 
 
 def fix(t):
