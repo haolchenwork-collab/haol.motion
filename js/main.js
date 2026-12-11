@@ -1291,15 +1291,6 @@ document.querySelectorAll('[data-clock]').forEach(function (el) {
         el.style.setProperty('--my', (e.clientY - r.top) + 'px');
       });
     });
-    // 導覽和篩選按鈕：微微被游標吸過去
-    document.querySelectorAll('.nav a, .filters button').forEach(function (el) {
-      el.classList.add('magnet');
-      el.addEventListener('pointermove', function (e) {
-        var r = el.getBoundingClientRect();
-        el.style.transform = 'translate(' + ((e.clientX - r.left - r.width / 2) * 0.25).toFixed(1) + 'px,' + ((e.clientY - r.top - r.height / 2) * 0.35).toFixed(1) + 'px)';
-      });
-      el.addEventListener('pointerleave', function () { el.style.transform = ''; });
-    });
   }
 
   // 數字跳動：<b data-count>
