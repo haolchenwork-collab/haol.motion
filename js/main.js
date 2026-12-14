@@ -110,6 +110,39 @@ function trackPlay(name, title) {
   })();
 })();
 
+// 0e. 觀看：首頁 Reel 或作品頁主影片「真的在畫面上播放」累計滿 3 秒就記一次 watch/<作品>，自動播放也算。
+// 要同時：影片正在播、分頁在前面、影片有一半以上在視窗內。Vimeo 嵌入的影片讀不到狀態，仍然只算按播放。
+(function () {
+  var WATCH_MS = 3000;
+  function setup(v, name, title) {
+    var visible = false, ms = 0, sent = false, io;
+    if ('IntersectionObserver' in window) {
+      io = new IntersectionObserver(function (es) { visible = es[es.length - 1].intersectionRatio >= 0.5; }, { threshold: [0, 0.5, 1] });
+      io.observe(v);
+    } else { visible = true; }
+    var timer = setInterval(function () {
+      if (sent) { clearInterval(timer); return; }
+      if (document.visibilityState !== 'visible' || !visible || v.paused || v.ended || v.readyState < 3) return;
+      ms += 500;
+      if (ms >= WATCH_MS) {
+        sent = true; clearInterval(timer); if (io) io.disconnect();
+        try {
+          if (window.goatcounter && window.goatcounter.count) {
+            window.goatcounter.count({ path: 'watch/' + name, title: title || name, event: true, no_session: true });
+          }
+        } catch (e) {}
+      }
+    }, 500);
+  }
+  var slug = pageSlug();
+  var reel = document.querySelector('video[data-reel-bg]');
+  if (reel) setup(reel, 'reel', 'Reel');
+  else if (slug !== 'home') {
+    var film = document.querySelector('.pj-film video');
+    if (film) setup(film, slug, document.title.split(' | ')[0]);
+  }
+})();
+
 // 0b. 停留時間：只算分頁真的開在前面的時間，離開或切走時記一次 stay/<頁面>/<區間>。
 // 用區間不記秒數，GoatCounter 才算得出各區間有幾個人；後台再換算成平均停留。
 (function () {

@@ -81,7 +81,7 @@ export async function onRequestGet({ request, env }) {
   // Cache each range for a few minutes so reloading the page or switching
   // tabs does not run into GoatCounter's rate limit.
   const cache = typeof caches !== "undefined" ? caches.default : null;
-  const cacheKey = new Request(new URL(request.url).origin + "/__stats-cache/v6/" + encodeURIComponent(range));
+  const cacheKey = new Request(new URL(request.url).origin + "/__stats-cache/v7/" + encodeURIComponent(range));
   try {
     const cached = cache && (await cache.match(cacheKey));
     if (cached) return cached;
@@ -117,6 +117,7 @@ export async function onRequestGet({ request, env }) {
     const stay = new Map(); // page -> { b: { bucket: count } }
     const previews = new Map();
     const contacts = [];
+    const watches = []; // watch/<page>: a film actually playing on screen for 3 s, autoplay included
     let visitors = null; // one "visitor" event per browser per day, sent from js/main.js
     for (const h of hitRows) {
       if (h.event) {
@@ -127,6 +128,7 @@ export async function onRequestGet({ request, env }) {
         // Contact clicks arrive as contact/<channel>/<page>.
         const ct = h.path.match(/^contact\/([^/]+)\/(.+)$/);
         if (ct) contacts.push({ name: ct[1], page: ct[2], count: h.count });
+        if (h.path.startsWith("watch/")) watches.push({ name: h.path.slice(6), title: h.title || "", count: h.count });
         const pv = h.path.match(/^preview\/(.+)\/([^/]+)$/);
         if (pv && PREVIEW_MID[pv[2]]) {
           const cur = previews.get(pv[1]) || { name: pv[1], b: {} };
@@ -162,6 +164,7 @@ export async function onRequestGet({ request, env }) {
       prevTotal,
       plays: plays.sort((a, b) => b.count - a.count),
       contacts,
+      watches: watches.sort((a, b) => b.count - a.count),
       previews: [...previews.values()].map((p) => ({ name: p.name, ...stayStats(p.b, PREVIEW_MID) })).sort((a, b) => b.n - a.n),
       stay: { ...stayStats(all), buckets: Object.keys(STAY_MID).map((k) => ({ name: k, count: all[k] || 0 })), pages: stayPages },
       daily: (total.stats || []).map((s) => ({ day: s.day, count: s.daily })),
