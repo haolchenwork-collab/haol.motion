@@ -1351,7 +1351,8 @@ document.querySelectorAll('[data-clock]').forEach(function (el) {
     var lastLink = null;
     var NAME = 'pj-media';
     var cardSel = '.works a.w, #work-list .card, a.card';
-    var path = function (u) { try { return new URL(u, location.href).pathname.replace(/index\.html$/, ''); } catch (err) { return ''; } };
+    // Cloudflare 會把 xxx.html 轉成 xxx，所以比對網址時去掉 .html
+    var path = function (u) { try { return new URL(u, location.href).pathname.replace(/(index)?\.html$/, '').replace(/\/index$/, '/'); } catch (err) { return ''; } };
     var inView = function (el) {
       var r = el.getBoundingClientRect();
       return r.width > 0 && r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth;
