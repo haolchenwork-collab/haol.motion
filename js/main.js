@@ -1344,7 +1344,62 @@ document.querySelectorAll('[data-clock]').forEach(function (el) {
     nums.forEach(function (n) { nio.observe(n); });
   }
 
-  // 換頁轉場：快速淡出淡入（選單不動）
+  // 卡片放大接成作品頁：瀏覽器支援跨頁 View Transitions 時（Chrome、Edge、Safari 18.2+）
+  // 由瀏覽器做換頁動畫，點到的卡片畫面會放大移到作品頁的主影片位置；回上一頁時反過來縮回卡片。
+  var hasVT = 'onpageswap' in window && 'onpagereveal' in window;
+  if (hasVT) {
+    var lastLink = null;
+    var NAME = 'pj-media';
+    var cardSel = '.works a.w, #work-list .card, a.card';
+    var path = function (u) { try { return new URL(u, location.href).pathname.replace(/index\.html$/, ''); } catch (err) { return ''; } };
+    var inView = function (el) {
+      var r = el.getBoundingClientRect();
+      return r.width > 0 && r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth;
+    };
+    var filmMedia = function () { return document.querySelector('.pj-film .media'); };
+    // 找本頁連到某網址、而且看得到的卡片畫面（堆疊模式優先選正前方那張）
+    var cardMedia = function (url, prefer) {
+      var want = path(url), best = null;
+      if (prefer && path(prefer.href) === want) {
+        var m0 = prefer.querySelector('.media');
+        if (m0 && inView(m0)) return m0;
+      }
+      document.querySelectorAll(cardSel).forEach(function (a) {
+        if (best || path(a.href) !== want || a.offsetParent === null) return;
+        if (a.closest('.is-stack') && !a.classList.contains('is-front')) return;
+        var m = a.querySelector('.media');
+        if (m && inView(m)) best = m;
+      });
+      return best;
+    };
+    var tag = function (el, vt) {
+      if (!el) return;
+      el.style.viewTransitionName = NAME;
+      vt.finished.finally(function () { el.style.viewTransitionName = ''; });
+    };
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (a) lastLink = a;
+    }, true);
+    // 離開這頁：卡片 → 作品頁，或作品頁 → 列表／首頁
+    addEventListener('pageswap', function (e) {
+      if (!e.viewTransition || !e.activation || !e.activation.entry) return;
+      var to = e.activation.entry.url;
+      var m = filmMedia();
+      if (m) { if (inView(m)) tag(m, e.viewTransition); return; }
+      tag(cardMedia(to, lastLink), e.viewTransition);
+    });
+    // 進到這頁
+    addEventListener('pagereveal', function (e) {
+      if (!e.viewTransition) return;
+      var from = (window.navigation && navigation.activation && navigation.activation.from && navigation.activation.from.url) || document.referrer;
+      var m = filmMedia();
+      if (m) { tag(m, e.viewTransition); return; }
+      if (from) tag(cardMedia(from), e.viewTransition);
+    });
+  }
+
+  // 換頁轉場：快速淡出淡入（選單不動）；支援 View Transitions 時交給瀏覽器
   var incoming = null;
   try { incoming = sessionStorage.getItem('pt'); sessionStorage.removeItem('pt'); } catch (err) {}
   if (incoming !== null) root.classList.add('pt-enter');
@@ -1352,7 +1407,7 @@ document.querySelectorAll('[data-clock]').forEach(function (el) {
   setTimeout(function () { root.classList.remove('pt-enter'); }, 500);
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
-    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || a.target === '_blank' || a.hasAttribute('data-film') || a.hasAttribute('download')) return;
+    if (hasVT || !a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || a.target === '_blank' || a.hasAttribute('data-film') || a.hasAttribute('download')) return;
     var url = new URL(a.href, location.href);
     if (url.origin !== location.origin || url.protocol.indexOf('http') !== 0) return;
     if (url.pathname === location.pathname && url.hash) return;
